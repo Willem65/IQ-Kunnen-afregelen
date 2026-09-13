@@ -8,7 +8,7 @@
 
 ## 📋 Overzicht
 
-Het **DigiWuffum RF Controller** project is een krachtige firmware-oplossing voor de **ESP32** microcontroller, ontworpen voor het realtime aansturen van een **ADF4351 RF Synthesizer** (35 MHz tot 4,4 GHz) en een gekoppelde **FPGA I/Q Modulator / Demodulator**.
+Het **DigiWuffum RF Controller** project is een krachtige firmware-oplossing voor de **ESP32** microcontroller, ontworpen voor het realtime aansturen van een **ADF4351 RF Synthesizer** (35 MHz tot 4,4 GHz) en een gekoppelde **FPGA I/Q Modulator **.
 
 Het systeem biedt zowel een **interactieve Web GUI (via WebSockets)** als een **Seriële CLI interface (115200 baud)** voor het nauwkeurig afregelen van de frequentie, kristal-offset correctie, uitgangsvermogen en FPGA-parameters (I, Q, Fase, Test, Balans). Alle instellingen worden automatisch na 10 seconden opgeslagen in het non-volatile EEPROM-geheugen van de ESP32.
 
